@@ -1,0 +1,21 @@
+# Node.js dependencies
+node_modules/
+frontend/node_modules/
+
+# Python virtual environment
+venv/
+backend/venv/
+__pycache__/
+backend/__pycache__/
+*.pyc
+
+# Excel / Word temporary files
+~$*
+*.tmp
+
+# Vercel folder
+.vercel/
+
+# Production builds
+dist/
+frontend/dist/

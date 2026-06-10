@@ -1,0 +1,97 @@
+SL#,Month,Invoice #,Client Name,Operating Unit,Invoice Amount,WHT Amount,WHST Amount,Total Tax,Net Payment Received,Payment Date,Payment Status,Remarks,Bank Transfer To
+PAYMENTS RECEIVED - JANUARY 2026
+1,January,FES-BAL-1146,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,50590,"(3,503)","(2,869)",-(6372),44218,30-Jan-26,RECEIVED,Payment Processed,Bank Alfalah
+2,January,FES-BAL-1200,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,195885,"(13,565)","(11,108)",-(24673),171212,30-Jan-26,RECEIVED,Payment Processed,Bank Alfalah
+3,January,FES-BAL-988,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,235300,"(16,295)","(13,343)",-(29638),205663,30-Jan-26,RECEIVED,Payment Processed,Bank Alfalah
+4,January,FES-BAL-820,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,685377,"(47,462)","(38,865)",-(86327),599050,30-Jan-26,RECEIVED,Payment Processed,Bank Alfalah
+5,January,FES-BAL-877,Fast Engineering Solutions,BAFL Pakistan Islamic - OU,151100,"(10,464)","(8,568)",-(19032),132069,01-Jan-26,RECEIVED,Payment Processed,Bank Alfalah
+6,January,FES-BAL-1232,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,73976,"(4,069)","(3,134)",-(7203),66772,06-Mar-26,RECEIVED,Payment Processed,Bank Alfalah
+7,January,FES-BAL-1232-A,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,13055,"(1,958)","(1,703)",-(3661),9394,06-Mar-26,RECEIVED,Payment Processed,Bank Alfalah
+8,January,FES-BAL-878,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,288950,"(20,010)","(16,385)",-(36395),252555,01-Jan-26,RECEIVED,Payment Processed,Bank Alfalah
+9,January,FES-BAL-880,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,169685,"(11,751)","(9,622)",-(21373),148312,01-Jan-26,RECEIVED,Payment Processed,Bank Alfalah
+10,January,FES-BAL-881,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,390415,"(27,036)","(22,139)",-(49175),341240,01-Jan-26,RECEIVED,Payment Processed,Bank Alfalah
+
+PAYMENTS RECEIVED - FEBRUARY 2026
+11,February,FES-BAL-1227,Fast Engineering Solutions,BAFL Pakistan Islamic - OU,136900,"(9,480)","(7,762)",-(17242),119657,13-Feb-26,RECEIVED,Payment Processed,Bank Alfalah
+12,February,FES-BAL-1195,Fast Engineering Solutions,BAFL Pakistan Islamic - OU,26800,"(1,856)","(1,520)",-(3376),23425,27-Feb-26,RECEIVED,Payment Processed,Bank Alfalah
+13,February,FES-BAL-1197,Fast Engineering Solutions,BAFL Pakistan Islamic - OU,51460,"(3,564)","(2,918)",-(6482),44979,27-Feb-26,RECEIVED,Payment Processed,Bank Alfalah
+14,February,FES-BAL-1004,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,48500,"(3,359)","(2,750)",-(6109),42391,10-Feb-26,RECEIVED,Payment Processed,Bank Alfalah
+15,February,FES-BAL-981,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,463280,"(69,492)","(63,901)",-(133393),329887,10-Feb-26,RECEIVED,Payment Processed,Bank Alfalah
+16,February,FES-BAL-982,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,99500,"(14,925)","(13,724)",-(28649),70851,10-Feb-26,RECEIVED,Payment Processed,Bank Alfalah
+17,February,FES-BAL-1005,Fast Engineering Solutions,BAFL Pakistan Islamic - OU,131750,"(9,124)","(7,470)",-(16594),115156,10-Feb-26,RECEIVED,Payment Processed,Bank Alfalah
+18,February,FES-BAL-1140,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,6000,"(416)"," (340)",-(756),5244,27-Feb-26,RECEIVED,Payment Processed,Bank Alfalah
+19,February,FES-BAL-1148,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,86580,"(5,996)","(4,910)",-(10906),75675,27-Feb-26,RECEIVED,Payment Processed,Bank Alfalah
+20,February,FES-BAL-1175,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,213900,"(14,813)","(12,129)",-(26942),186958,27-Feb-26,RECEIVED,Payment Processed,Bank Alfalah
+21,February,FES-BAL-1184,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,265000,"(18,351)","(15,027)",-(33378),231622,27-Feb-26,RECEIVED,Payment Processed,Bank Alfalah
+22,February,FES-BAL-1185,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,98000,"(6,787)","(5,557)",-(12344),85656,27-Feb-26,RECEIVED,Payment Processed,Bank Alfalah
+23,February,FES-BAL-1196,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,9200," (637)"," (522)",-(1159),8041,27-Feb-26,RECEIVED,Payment Processed,Bank Alfalah
+24,February,FES-BAL-1165,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,153825,"(10,652)","(8,723)",-(19375),134450,13-Feb-26,RECEIVED,Payment Processed,Bank Alfalah
+25,February,FES-BAL-1191,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,117530,"(8,139)","(6,665)",-(14804),102726,13-Feb-26,RECEIVED,Payment Processed,Bank Alfalah
+26,February,FES-BAL-1192,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,716200,"(49,597)","(40,613)",-(90210),625990,13-Feb-26,RECEIVED,Payment Processed,Bank Alfalah
+27,February,FES-BAL-1223,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,40800,"(2,825)","(2,314)",-(5139),35661,13-Feb-26,RECEIVED,Payment Processed,Bank Alfalah
+
+PAYMENTS RECEIVED - MARCH 2026
+28,March,FES-BAL-1304,Fast Engineering Solutions,BAFL Pakistan Islamic - OU,18000,"(1,247)","(1,021)",-(2268),15733,19-Mar-26,RECEIVED,Payment Processed,Bank Alfalah
+29,March,FES-BAL-1228,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,140000,"(9,695)","(7,939)",-(17634),122366,19-Mar-26,RECEIVED,Payment Processed,Bank Alfalah
+30,March,FES-BAL-1233,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,115000,"(7,964)","(6,521)",-(14485),100515,19-Mar-26,RECEIVED,Payment Processed,Bank Alfalah
+31,March,FES-BAL-1334,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,9000," (623)"," (510)",-(1133),7866,19-Mar-26,RECEIVED,Payment Processed,Bank Alfalah
+32,March,FES-BAL-1335,Fast Engineering Solutions,BAFL Pakistan Conventional - OU,260000,"(18,005)","(14,744)",-(32749),227251,19-Mar-26,RECEIVED,Payment Processed,Bank Alfalah
+
+PAYMENTS PENDING - JANUARY 2026
+33,January,FES-BAL-1317,Fast Engineering Solutions,BAL - Central,13500,N/A,N/A,N/A,N/A,PENDING,PENDING,Waiting for Payment to be Released,N/A
+34,January,FES-BAL-1317,Fast Engineering Solutions,BAL - Central,9500,N/A,N/A,N/A,N/A,PENDING,PENDING,Waiting for Payment to be Released,N/A
+35,January,FES-BAL-1317,Fast Engineering Solutions,BAL - Central,10000,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O # is not Updated,N/A
+36,January,FES-BAL-1317,Fast Engineering Solutions,BAL - Central,14090,N/A,N/A,N/A,N/A,PENDING,PENDING,Waiting for Payment to be Released,N/A
+37,January,FES-BAL-1317,Fast Engineering Solutions,BAL - Central,18000,N/A,N/A,N/A,N/A,PENDING,PENDING,Waiting for Payment to be Released,N/A
+38,January,FES-BAL-1317,Fast Engineering Solutions,BAL - Central,37200,N/A,N/A,N/A,N/A,PENDING,PENDING,Waiting for Payment to be Released,N/A
+39,January,FES-BAL-1317,Fast Engineering Solutions,BAL - Central,26100,N/A,N/A,N/A,N/A,PENDING,PENDING,Waiting for Payment to be Released,N/A
+40,January,FES-BAL-1317,Fast Engineering Solutions,BAL - Central,9500,N/A,N/A,N/A,N/A,PENDING,PENDING,Waiting for Payment to be Released,N/A
+41,January,FES-BAL-1317,Fast Engineering Solutions,BAL - Central,92380,N/A,N/A,N/A,N/A,PENDING,PENDING,Waiting for Payment to be Released,N/A
+42,January,FES-BAL-1317,Fast Engineering Solutions,BAL - Central,58420,N/A,N/A,N/A,N/A,PENDING,PENDING,Waiting for Payment to be Released,N/A
+43,January,FES-BAL-1317,Fast Engineering Solutions,BAL - Central,23800,N/A,N/A,N/A,N/A,PENDING,PENDING,Waiting for Payment to be Released,N/A
+44,January,FES-BAL-1317,Fast Engineering Solutions,BAL - Central,12500,N/A,N/A,N/A,N/A,PENDING,PENDING,Waiting for Payment to be Released,N/A
+45,January,FES-BAL-1317,Fast Engineering Solutions,BAL - Central,16350,N/A,N/A,N/A,N/A,PENDING,PENDING,Waiting for Payment to be Released,N/A
+46,January,FES-BAL-1317,Fast Engineering Solutions,BAL - Central,25010,N/A,N/A,N/A,N/A,PENDING,PENDING,Waiting for Payment to be Released,N/A
+47,January,FES-BAL-1237,Fast Engineering Solutions,BAL-IBG,92210,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O PENDING FROM BANK,N/A
+48,January,FES-BAL-1238,Fast Engineering Solutions,BAL - Central,261860,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O PENDING FROM BANK,N/A
+49,January,FES-BAL-1301,Fast Engineering Solutions,BAL - Central,610685,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O PENDING FROM BANK,N/A
+50,January,FES-BAL-1303,Fast Engineering Solutions,BAL-IBG,558650,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O PENDING FROM BANK,N/A
+51,January,FES-BAL-1304,Fast Engineering Solutions,BAL-IBG,18000,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O # is not Updated,N/A
+52,January,FES-BAL-1306,Fast Engineering Solutions,SBL,12000,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O # is not Updated,N/A
+53,January,FES-SBL-1342,Fast Engineering Solutions,SBL,168580,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O # is not Updated,N/A
+54,January,FES-DIB-1257,Fast Engineering Solutions,DIB,17000,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O # is not Updated,N/A
+55,January,FES-SBL-1256,Fast Engineering Solutions,SBL,98880,N/A,N/A,N/A,N/A,PENDING,PENDING,PAYMENT RECEIVED But PO # is missing,Bank Alfalah
+56,January,FES-JS-1321,Fast Engineering Solutions,JS,96150,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O # is not Updated,N/A
+57,January,FES-BAL-1320,Fast Engineering Solutions,BAL-IBG,106233,N/A,N/A,N/A,N/A,PENDING,PENDING,Waiting for Payment to be Released,N/A
+58,January,FES-BAL-1320,Fast Engineering Solutions,BAL-IBG,233050,N/A,N/A,N/A,N/A,PENDING,PENDING,Waiting for Payment to be Released,N/A
+59,January,FES-BAL-1349,Fast Engineering Solutions,BAL - Central,17000,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O PENDING FROM BANK,N/A
+60,January,FES-BAL-1349,Fast Engineering Solutions,BAL-IBG,31000,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O PENDING FROM BANK,N/A
+61,January,FES-BAL-1349,Fast Engineering Solutions,BAL-IBG,10000,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O PENDING FROM BANK,N/A
+62,January,FES-SBL-1331,Fast Engineering Solutions,SBL,33000,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O # is not Updated,16-Mar-26
+
+PAYMENTS PENDING - FEBRUARY 2026
+63,February,FES-BAL-1324,Fast Engineering Solutions,BAL - Central,625870,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O PENDING FROM BANK,N/A
+64,February,FES-BAL-1340,Fast Engineering Solutions,BAL - Central,218105,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O PENDING FROM BANK,N/A
+65,February,FES-IBG-1341,Fast Engineering Solutions,BAL-IBG,62230,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O PENDING FROM BANK,N/A
+66,February,FES-DIB-1343,Fast Engineering Solutions,DIB,18600,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O PENDING FROM BANK,N/A
+67,February,FES-JS-1332,Fast Engineering Solutions,JS,15500,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O # is not updated for Payment,N/A
+68,February,FES-BAL-1334,Fast Engineering Solutions,BAL,9000,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O # is not updated for Payment,N/A
+69,February,FES-BAL-1336,Fast Engineering Solutions,BAL,19000,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O # is not updated for Payment,N/A
+70,February,FES-DIB-1333,Fast Engineering Solutions,DIB,27092,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O # is not updated for Payment,N/A
+71,February,FES-SBL-1339,Fast Engineering Solutions,SBL,79710,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O # is not updated for Payment,26-Mar-26
+72,February,FES-UBL-1330,Fast Engineering Solutions,UBL,17000,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O # is not updated for Payment,N/A
+73,February,FES-IBG-1344,Fast Engineering Solutions,BAL-IBG,611205,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O # is not updated for Payment,N/A
+74,February,FES-IBG-1345,Fast Engineering Solutions,BAL-IBG,68920,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O # is not updated for Payment,N/A
+75,February,FES-BAL-1349,Fast Engineering Solutions,BAL - Central,13550,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O # is not updated for Payment,N/A
+
+PAYMENTS PENDING - MARCH 2026
+76,March,FES-BAL-1351,Fast Engineering Solutions,BAL - Central,563079,N/A,N/A,N/A,N/A,PENDING,PENDING,P.O # is not updated for Payment,N/A
+77,March,FES-BAL-1366,Fast Engineering Solutions,BAL - Central,488860,N/A,N/A,N/A,N/A,PENDING,PENDING,Still Pending,N/A
+
+SUMMARY STATISTICS
+,TOTAL PAYMENTS RECEIVED (34 Invoices),4942047,,TOTAL RECEIVED AFTER TAX,,3476599
+,TOTAL PAYMENTS PENDING (44 Invoices),4761656,,AWAITING PAYMENT
+,,,
+,TOTAL INVOICES (78),,6703703,,
+,PAYMENT SUCCESS RATE,,61%,,
+,PENDING RATE,,39%,,

@@ -1,0 +1,53 @@
+================================================================================
+EMAIL TO EXCEL AUTOMATOR - CRITICAL BUG FIXES (June 1, 2026)
+================================================================================
+
+THREE CRITICAL ISSUES FIXED:
+
+1. DUPLICATE ENTRIES BUG ✓
+   Problem: Same email scanned multiple times created duplicate entries
+   Solution: Added email_exists_in_sheet() function that checks for duplicates
+   - Compares email subject + date before adding new row
+   - Duplicates are skipped with [DUPLICATE SKIPPED] log message
+   
+2. WRONG MONTH SHEET SELECTION BUG ✓
+   Problem: App always used today's date instead of email date to pick sheet
+   - If email was from May 15 but today is June 1, data went to June sheet (WRONG)
+   Solution: Added parse_email_date() and get_sheet_name_by_date() functions
+   - Now extracts the ACTUAL email date from Gmail message headers
+   - Selects correct month sheet based on when email was actually sent
+   - Example: May 15 email → May 2026 sheet (CORRECT)
+   
+3. DATE RECORDING BUG ✓
+   Problem: Always recorded today's date even for old emails
+   - May 15 email recorded as "June 1" with "June 1" in remarks (WRONG)
+   Solution: Uses email's actual date from Gmail headers
+   - Now records "15-May-26" for emails from May 15
+   - Remarks show correct email date: "Auto-Sync (15-May-26): Subject..."
+   - Today June 1 email recorded as "1-Jun-26" (CORRECT)
+
+CHANGES MADE:
+File: backend/excel_manager.py
+- Added 3 new helper functions
+- Updated match_and_update_excel() to use email dates instead of today's date
+- Added duplicate detection before creating new rows
+- Added June 2026 to supported sheets list
+
+TESTING CHECKLIST:
+[ ] Run app and scan Gmail
+[ ] Verify old emails go to correct month (May emails → May sheet, June → June sheet)
+[ ] Verify dates recorded correctly match email dates
+[ ] Scan same email twice - second should be marked [DUPLICATE SKIPPED]
+[ ] Check remarks show correct email date, not today's date
+
+HOW TO TEST:
+1. Start app: python Start_Excel_Automator.bat
+2. Configure Gmail in settings
+3. Click "Scan Gmail"
+4. Check the log for [DUPLICATE SKIPPED] messages
+5. Open Excel file and verify:
+   - New entries in correct month sheets
+   - Entry dates match email dates (not today's date)
+   - No duplicate rows for same email
+
+================================================================================

@@ -1,0 +1,33 @@
+﻿STATUS,Invoice (COMPLETE file),SL#,Month,Invoice Amount,Payment Date,Net Received,How Matched,Sheet Found In,SR #,CSV Row#,Complaint Date,Client,Branch,Ticket/Subject,Invoice# in CSV,PO# in CSV,Payment Status in CSV,Amount in CSV,Exact Column & Value Found
+✅ FOUND,FES-BAL-988 (via PO 362112),3,January,235300,30-Jan-26,205663,PO# 362112 in P.O NUMBER,January (Regular),147,Row 148,22-Jan-26,BAL,Uggoki Branch Sialkot,RE: UPS BACKUP ARRANGEMENT FOR CDM,,362112,,,P.O NUMBER: 362112
+✅ FOUND,FES-BAL-878 (via PO 359404),8,January,288950,01-Jan-26,252555,PO# 359404 in P.O NUMBER,January (Regular),148,Row 149,22-Jan-26,BAL,Alipur Chattha Branch,RE: Smoke Detector not Working--Alipur Chattha 0454,,359404,,,P.O NUMBER: 359404
+✅ FOUND,FES-BAL-820 (via PO 352358),4,January,685377,30-Jan-26,599050,PO# 352358 in P.O NUMBER,January (Regular),149,Row 150,22-Jan-26,BAL,Area Office Sheikhupura,RE: Urgent: Exhaust Fan Requirement for Area Office Sheikhup,,352358,,,P.O NUMBER: 352358
+✅ FOUND,FES-BAL-880 (via PO 359406),9,January,169685,01-Jan-26,148312,PO# 359406 in P.O NUMBER,January (Regular),150,Row 151,22-Jan-26,BAL,Pasrur Branch,fire alarm issue /smoke,,359406,,,P.O NUMBER: 359406
+✅ FOUND,FES-BAL-988 (via PO 362112),3,January,235300,30-Jan-26,205663,PO# 362112 in P.O NUMBER,January (Fresh),140,Row 141,22-Jan-26,BAL,Uggoki Branch Sialkot,RE: UPS BACKUP ARRANGEMENT FOR CDM,,362112,,,P.O NUMBER: 362112
+✅ FOUND,FES-BAL-878 (via PO 359404),8,January,288950,01-Jan-26,252555,PO# 359404 in P.O NUMBER,January (Fresh),141,Row 142,22-Jan-26,BAL,Alipur Chattha Branch,RE: Smoke Detector not Working--Alipur Chattha 0454,,359404,,,P.O NUMBER: 359404
+✅ FOUND,FES-BAL-820 (via PO 352358),4,January,685377,30-Jan-26,599050,PO# 352358 in P.O NUMBER,January (Fresh),142,Row 143,22-Jan-26,BAL,Area Office Sheikhupura,RE: Urgent: Exhaust Fan Requirement for Area Office Sheikhup,,352358,,,P.O NUMBER: 352358
+✅ FOUND,FES-BAL-880 (via PO 359406),9,January,169685,01-Jan-26,148312,PO# 359406 in P.O NUMBER,January (Fresh),143,Row 144,22-Jan-26,BAL,Pasrur Branch,fire alarm issue /smoke,,359406,,,P.O NUMBER: 359406
+✅ FOUND,FES-UBL-1330,72,February,17000,PENDING,N/A,Invoice # in EXPENSE ON SITE,February,20,Row 21,12-Feb-26,UBL,Kala Branch,89688,N/A,18-Feb-26 to 18-Feb-26,,N/A,EXPENSE ON SITE: FES-UBL-1330
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1004,14,February,48500,10-Feb-26,42391,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1005,17,February,131750,10-Feb-26,115156,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1140,18,February,6000,27-Feb-26,5244,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1146,1,January,50590,30-Jan-26,44218,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1148,19,February,86580,27-Feb-26,75675,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1165,24,February,153825,13-Feb-26,134450,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1175,20,February,213900,27-Feb-26,186958,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1184,21,February,265000,27-Feb-26,231622,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1185,22,February,98000,27-Feb-26,85656,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1191,25,February,117530,13-Feb-26,102726,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1192,26,February,716200,13-Feb-26,625990,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1195,12,February,26800,27-Feb-26,23425,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1196,23,February,9200,27-Feb-26,8041,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1197,13,February,51460,27-Feb-26,44979,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1200,2,January,195885,30-Jan-26,171212,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1223,27,February,40800,13-Feb-26,35661,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1227,11,February,136900,13-Feb-26,119657,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1228,29,March,140000,19-Mar-26,122366,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-1335,32,March,260000,19-Mar-26,227251,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-877,5,January,151100,01-Jan-26,132069,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-881,10,January,390415,01-Jan-26,341240,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-981,15,February,463280,10-Feb-26,329887,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,
+❌ NOT IN ANY MONTHLY CSV,FES-BAL-982,16,February,99500,10-Feb-26,70851,"No match found in Invoice#, PO#, Expense, or Remarks columns",,,,,,,,,,,,

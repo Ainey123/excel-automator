@@ -1,0 +1,58 @@
+Month,SR #,DATE,INVOICE #,CLIENT NAME,BRANCH,INVOICE AMOUNT,PAYMENT STATUS,PAYMENT RECEIVED DATE,NET AMOUNT,REMARKS
+JANUARY,2,2-Jan-26,FES-BAL-1317,BAL,Chuburji Branch Lahore,"13,500.00",Pending ,N/A,N/A,Waiting for Payment to be Released
+JANUARY,5,5-Jan-26,FES-BAL-1317,BAL,Jaranwala Road Mandi Faizabad Branch,"9,500.00",Pending ,N/A,N/A,Waiting for Payment to be Released
+JANUARY,7,5-Jan-26,FES-BAL-1317,BAL,Kalasky Branch,"10,000.00",Pending ,N/A,N/A,P.O # is not Updated
+JANUARY,8,6-Jan-26,FES-BAL-1317,BAL,Shahdra Branch Lahore,"14,090.00",Pending ,N/A,N/A,Waiting for Payment to be Released
+JANUARY,11,6-Jan-26,FES-BAL-1317,BAL,Kunjha Branch Gujrat,"18,000.00",Pending ,N/A,N/A,Waiting for Payment to be Released
+JANUARY,22,7-Jan-26,FES-BAL-1317,BAL,Qilla Didar Singh Branch Gujranwala,"37,200.00",Pending,N/A,N/A,Waiting for Payment to be Released
+JANUARY,26,7-Jan-26,FES-BAL-1237,BAL-IBG,IB Main Branch Lahore,"92,210.00",N/A,N/A,N/A,P.O PENDING FROM BANK
+JANUARY,29,8-Jan-26,FES-BAL-1317,BAL,Kamoke Branch,"9,000.00",Pending,N/A,N/A,P.O # is not Updated
+JANUARY,30,8-Jan-26,FES-SBL-1236,SBL,Jampur Branch DG Khan,"95,650.00",Received,4-Feb-26,"95,650.00",PAYMENT RECEIVED But P.O # is missing
+JANUARY,31,8-Jan-26,FES-BAL-1317,BAL,Canal View Housing Society Branch Gujranwala,"23,800.00",Pending,N/A,N/A,Waiting for Payment to be Released
+JANUARY,32,8-Jan-26,FES-BAL-1317,BAL,Khichiyan Pulli Top Kahna Branch Sialkot,"12,500.00",Pending,N/A,N/A,Waiting for Payment to be Released
+JANUARY,33,8-Jan-26,FES-SBL-1342,SBL,Adda Zafar Chowk Branch,"168,580.00",Pending ,N/A,N/A,P.O # is not Updated
+JANUARY,34,8-Jan-26,FES-BAL-1317,BAL,Ugoki Branch Sialkot,"16,350.00",Pending,N/A,N/A,Waiting for Payment to be Released
+JANUARY,48,12-Jan-26,FES-BAL-1317,BAL,Sheikhpura Main Branch,"26,100.00",Pending,N/A,N/A,Waiting for Payment to be Released
+JANUARY,49,12-Jan-26,FES-BAL-1317,BAL,Chuburji Branch Lahore,"9,500.00",Pending,N/A,N/A,Waiting for Payment to be Released
+JANUARY,56,13-Jan-26,FES-BAL-1317,BAL,Kotli Loharan Branch Sialkot,"25,010.00",Pending,N/A,N/A,Waiting for Payment to be Released
+JANUARY,57,13-Jan-26,FES-SBL-1256,SBL,Raiwind Branch,"98,880.00",Received,4-Feb-26,"98,880.00",PAYMENT RECEIVED But P.O # is missing
+JANUARY,68,14-Jan-26,FES-BAL-1320,BAL-IBG,IBG Y Block Branch Lahore,"106,233.00",Pending,N/A,N/A,Waiting for Payment to be Released
+JANUARY,69,14-Jan-26,FES-BAL-1320,BAL-IBG,Circular Road Branch Daska,"233,050.00",Pending,N/A,N/A,Waiting for Payment to be Released
+JANUARY,76,15-Jan-26,FES-JS-1321,JS,Sambrial Branch,"96,150.00",Pending,N/A,N/A,P.O # is not Updated
+JANUARY,77,15-Jan-26,FES-DIB-1257,DIB,Badami Bagh Branch Lahore,"17,000.00",Pending ,N/A,N/A,P.O # is not Updated
+JANUARY,78,15-Jan-26,FES-BAL-1304,BAL-IBG,IBG Grain Market Branch,"18,000.00",Pending,N/A,N/A,P.O # is not Updated
+JANUARY,89,19-Jan-26,FES-BAL-1317,BAL,Carefour Anwer Industries Branch,"58,420.00",Pending,N/A,N/A,Waiting for Payment to be Released
+JANUARY,98,20-Jan-26,FES-SBL-1331,SBL,Main Branch Sialkot,"33,000.00",Received,16-Mar-26,"27,720.00",P.O # is not Updated
+JANUARY,101,20-Jan-26,FES-BAL-1349,BAL,Shahdra Branch Lahore,"17,000.00",Pending ,N/A,N/A,P.O PENDING FROM BANK
+JANUARY,107,22-Jan-26,FES-BAL-1317,BAL,People Wehra Shahlam Branch,"92,380.00",Pending ,N/A,N/A,Waiting for Payment to be Released
+JANUARY,119,26-Jan-26,FES-BAL-1349,BAL,Sattelite Town Branch Gujranwala,"31,000.00",Pending ,N/A,N/A,P.O PENDING FROM BANK
+JANUARY,120,26-Jan-26,FES-BAL-1349,BAL,DHA Phase VI Branch,"10,000.00",Pending ,N/A,N/A,P.O PENDING FROM BANK
+FEBRUARY,1,2-Feb-26,FES-BAL-1303,BAL-IBG,Sharakpur Sharif Branch,N/A,P.O PENDING FROM BANK,N/A,N/A,P.O PENDING FROM BANK
+FEBRUARY,2,2-Feb-26,FES-BAL-1324,BAL,Carrefour Anwar Industries,,"625,870.00",P.O PENDING FROM BANK,N/A,N/A,P.O PENDING FROM BANK
+FEBRUARY,3,2-Feb-26,FES-BAL-1324,BAL,Sunder Branch,,"625,870.00",P.O PENDING FROM BANK,N/A,N/A,P.O PENDING FROM BANK
+FEBRUARY,4,3-Feb-26,FES-BAL-1349,BAL,Kalaskay Branch Gujranwala,"13,550.00",Pending,N/A,N/A,P.O # is not updated for Payment
+FEBRUARY,5,3-Feb-26,FES-BAL-1303,BAL-IBG,NEW Garden Town Branch,,"558,650.00",P.O PENDING FROM BANK,N/A,N/A,P.O PENDING FROM BANK
+FEBRUARY,6,3-Feb-26,FES-BAL-1303,BAL-IBG,Khadim Ali Road Sialkot,,"558,650.00",P.O PENDING FROM BANK,N/A,N/A,P.O PENDING FROM BANK
+FEBRUARY,7,4-Feb-26,FES-BAL-1340,BAL,Kalaskay Branch Gujranwala,,"218,105.00",P.O PENDING FROM BANK,N/A,N/A,P.O PENDING FROM BANK
+FEBRUARY,8,4-Feb-26,FES-BAL-1324,BAL,Sunder Branch,,"625,870.00",P.O PENDING FROM BANK,N/A,N/A,P.O PENDING FROM BANK
+FEBRUARY,9,4-Feb-26,FES-BAL-1324,BAL,Muridke Branch,,"625,870.00",P.O PENDING FROM BANK,N/A,N/A,P.O PENDING FROM BANK
+FEBRUARY,10,16-Feb-26,FES-BAL-1340,BAL,Kamoki Branch Gujranwala,,"218,105.00",P.O PENDING FROM BANK,N/A,N/A,P.O PENDING FROM BANK
+FEBRUARY,11,18-Feb-26,FES-IBG-1341,BAL-IBG,IBG Johar Town Branch Lahore,,"62,230.00",P.O PENDING FROM BANK,N/A,N/A,P.O PENDING FROM BANK
+FEBRUARY,12,23-Feb-26,FES-BAL-1340,BAL,Urdu Bazar Branch Lahore,,"218,105.00",P.O PENDING FROM BANK,N/A,N/A,P.O PENDING FROM BANK
+FEBRUARY,13,23-Feb-26,FES-IBG-1341,BAL-IBG,IBG Chowk Mohri Sharif,,"62,230.00",P.O PENDING FROM BANK,N/A,N/A,P.O PENDING FROM BANK
+FEBRUARY,14,24-Feb-26,FES-BAL-1340,BAL,Fortress Stadium Branch,,"218,105.00",P.O PENDING FROM BANK,N/A,N/A,P.O PENDING FROM BANK
+FEBRUARY,15,25-Feb-26,FES-IBG-1341,BAL-IBG,Kot Radha Kishan,,"62,230.00",P.O PENDING FROM BANK,N/A,N/A,P.O PENDING FROM BANK
+FEBRUARY,16,27-Feb-26,FES-DIB-1343,DIB,SHARAH-E-QUAID-E-AZAM Branch,"18,600.00",Pending,N/A,N/A,P.O PENDING FROM BANK
+FEBRUARY,17,4-Feb-26,FES-JS-1332,JS,DHA Phase 6 Lahore,"15,500.00",Pending,N/A,N/A,P.O # is not updated for Payment
+FEBRUARY,18,11-Feb-26,FES-BAL-1334,BAL,Sheikhupura Road,"9,000.00",Pending,N/A,N/A,P.O # is not updated for Payment
+FEBRUARY,19,11-Feb-26,FES-BAL-1336,BAL,Haroonabad Branch,"19,000.00",Pending,N/A,N/A,P.O # is not updated for Payment
+FEBRUARY,21,14-Feb-26,FES-UBL-1330,UBL,UBL Ameen Mundeke Goraya,"17,000.00",Pending,N/A,N/A,P.O # is not updated for Payment
+FEBRUARY,22,20-Feb-26,FES-DIB-1333,DIB,Mall Road Branch Lahore,"27,092.00",Pending,N/A,N/A,P.O # is not updated for Payment
+FEBRUARY,23,23-Feb-26,FES-SBL-1339,SBL,Allama Iqbal Town,"79,710.00",Received,26-Mar-26,"66,956.00",P.O # is not updated for Payment
+FEBRUARY,29,25-Feb-26,FES-IBG-1344,BAL,Muridke Branch,,"611,205.00",P.O # is not updated for Payment,N/A,N/A,P.O # is not updated for Payment
+FEBRUARY,30,27-Feb-26,FES-BAL-1351,BAL,KAMOKE BRANCH,,"563,079.00",P.O # is not updated for Payment,N/A,N/A,P.O # is not updated for Payment
+FEBRUARY,31,25-Feb-26,FES-IBG-1345,BAL-IBG,Kasur Branch,,"68,920.00",P.O # is not updated for Payment,N/A,N/A,P.O # is not updated for Payment
+MARCH,4,3-Feb-26,FES-BAL-1349,BAL,Kalaskay Branch Gujranwala,"13,550.00",Received,N/A,"13,550.00",Invoice Received in March
+MARCH,16,27-Feb-26,FES-DIB-1343,DIB,SHARAH-E-QUAID-E-AZAM Branch,"18,600.00",Received,N/A,"18,600.00",Received in March
+MARCH,23,23-Feb-26,FES-SBL-1339,SBL,Allama Iqbal Town,"79,710.00",Received,26-Mar-26,"66,956.00",Payment Received in March
+MARCH,33,18-Feb-26,FES-BAL-1351,BAL,Adda Daska Road Branch,,"563,079.00",Still Pending,N/A,N/A,Invoiced in March Period

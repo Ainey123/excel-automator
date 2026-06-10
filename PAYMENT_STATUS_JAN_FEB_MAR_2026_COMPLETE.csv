@@ -1,0 +1,78 @@
+Month,SR #,DATE,INVOICE #,CLIENT NAME,BRANCH,INVOICE AMOUNT,PAYMENT STATUS,PAYMENT RECEIVED DATE,NET AMOUNT,REMARKS
+MARCH,1,03/02/2026,FES-IBG-1345,BAL-IBG,IB Main Branch Lahore,"68,920.00",Received,N/A,"68,920.00",Invoice Ready - Received in March
+MARCH,2,03/02/2026,FES-IBG-1345,BAL-IBG,Kot Lakhpat Branch,"68,920.00",Received,N/A,"68,920.00",Invoice Ready - Received in March
+MARCH,3,03/02/2026,FES-IBG-1346,BAL-IBG,M.A linnah Road Branch,"15,000.00",Pending,N/A,N/A,Invoice Ready but PO Pending
+MARCH,4,03/03/2026,FES-BAL-1366,BAL,Shakargarh Branch,"488,860.00",Received,25-Mar-26,"488,860.00",Invoice Ready - Received 25-Mar
+MARCH,5,03/03/2026,FES-IBG-1346,BAL-IBG,Eden Garden Branch,"15,000.00",Pending,N/A,N/A,Payment Pending - PO issue
+MARCH,6,03/04/2026,N/A,SBL,Depalpur Branch,"182,280.00",Pending,N/A,N/A,Approval Waiting
+MARCH,7,03/04/2026,FES-IBG-1346,BAL,DHUDIWALA BRANCH,"15,000.00",Pending,N/A,N/A,Payment Pending - PO issue
+MARCH,8,03/05/2026,FES-SBL-1361,SBL,Chunian Branch,"79,210.00",Pending,27-Mar-26,"79,210.00",Payment Pending but Listed in Bank Payments 27-Feb-26
+MARCH,9,03/05/2026,FES-BAL-1366,BAL,Nowsheran Virkan Branch,"488,860.00",Received,N/A,"488,860.00",Invoice Ready
+MARCH,10,03/05/2026,N/A,SBL,Thokar Niaz Baig Branch,"11,700.00",Pending,N/A,N/A,Approval Waiting
+MARCH,11,03/06/2026,FES-BAL-1366,BAL,Urdu Bazar Branch,"488,860.00",Received,N/A,"488,860.00",Invoice Ready
+MARCH,12,03/06/2026,FES-IBG-1365,BAL-IBG,Wahdat Road Branch,"47,380.00",Received,N/A,"47,380.00",Invoice Ready
+MARCH,13,03/06/2026,FES-DIB-1362,DIB,Badami Bagh Branch,"32,500.00",Pending,N/A,N/A,Payment Pending - PO issue
+MARCH,14,03/09/2026,N/A,JS,Town Hall Branch Rahim Yar Khan,"259,700.00",Pending,N/A,N/A,Approval Waiting
+MARCH,15,03/09/2026,N/A,BAL,Qila Didar Singh Branch,"153,470.00",Pending,N/A,N/A,Approval Waiting
+MARCH,16,03/09/2026,N/A,BAL-IBG,Shahab Pura Branch,N/A,In Progress,N/A,N/A,In Process
+MARCH,17,03/09/2026,FES-BAL-1351,BAL,WANDALA BARNCH SHAHDARA,"563,079.00",Received,12-Mar-26,"563,079.00",Invoice Ready - Listed in Bank Payments
+MARCH,18,03/09/2026,N/A,JS,Kacheri Chowk Branch Gujrat,"85,956.00",Pending,N/A,N/A,Payment Pending - Bank Processing
+MARCH,19,03/09/2026,N/A,BAL,Islampura Branch,"38,766.00",Pending,N/A,N/A,Approval Received but not paid
+MARCH,20,03/09/2026,FES-BAL-1351,BAL,WANDALA BARNCH SHAHDARA,"563,079.00",Received,12-Mar-26,"563,079.00",Invoice Ready
+MARCH,21,03/09/2026,N/A,BAL,DHUDIWALA BRANCH,"4,500.00",Received,N/A,N/A,Invoice Pending
+MARCH,22,03/09/2026,N/A,BAL,Manawala Branch,"28,000.00",Pending,N/A,N/A,Approval Waiting
+MARCH,23,03/10/2026,FES-IBG-1365,BAL-IBG,IBG - Shalimar Link Road,"129,918.00",Received,16-Mar-26,"129,918.00",Invoice Ready - Received
+MARCH,24,03/10/2026,N/A,BAL,Narowal Branch,"21,230.00",Received,N/A,"21,230.00",Invoice Ready
+MARCH,25,03/10/2026,N/A,SBL,Sheikhoo Sugar Mills,"0.00",Cancelled,N/A,N/A,Cancelled
+MARCH,26,03/10/2026,N/A,SBL,Sheikhoo Sugar Mills,"299,625.00",Pending,N/A,N/A,Approval Waiting
+MARCH,27,03/10/2026,N/A,JS,Kashmir Road Branch,"0.00",Cancelled,N/A,N/A,Cancelled
+MARCH,28,03/11/2026,FES-BAL-1366,BAL,Zafarwal Branch,"488,860.00",Received,18-Mar-26,"488,860.00",Invoice Ready
+MARCH,29,03/11/2026,FES-IBG-1367,BAL-IBG,Quide Azam Road branch,"12,300.00",Pending,N/A,N/A,Invoice Sent - Pending
+MARCH,30,03/11/2026,N/A,JS,Canal Road Branch,"76,915.00",Pending,N/A,N/A,Approval Waiting
+MARCH,31,03/12/2026,FES-BAL-1366,BAL,Kalaskay Branch,"488,860.00",Received,19-Mar-26,"488,860.00",Invoice Ready
+MARCH,32,03/12/2026,FES-BAL-1366,BAL,Kalaskay Branch,"488,860.00",Received,19-Mar-26,"488,860.00",Invoice Ready
+MARCH,33,03/12/2026,FES-BAL-1366,BAL,RAIL BAZAR,"488,860.00",Received,16-Mar-26,"488,860.00",Invoice Ready
+MARCH,34,03/13/2026,FES-BAL-1366,BAL,Urdu Bazar Branch,"488,860.00",Received,18-Mar-26,"488,860.00",Invoice Ready
+MARCH,35,03/13/2026,N/A,BAL,Wazirabad,"0.00",Cancelled,N/A,N/A,Cancelled
+MARCH,36,03/16/2026,FES-JS-1383,JS,Paris Road Branch,"120,000.00",Pending,18-Apr-26,"120,000.00",Payment Pending - Received Late April
+MARCH,37,03/16/2026,N/A,JS,College Road Branch,"180,980.00",Pending,N/A,N/A,Approval Waiting
+MARCH,38,03/16/2026,FES-JS-1363,JS,Jail Road Branch,"18,500.00",Pending,N/A,N/A,Invoice Sent - Pending
+MARCH,39,03/16/2026,N/A,JS,Wireless Pull Branch RYK,"81,080.00",Pending,N/A,N/A,Approval Waiting
+MARCH,40,03/17/2026,FES-BAL-1368,BAL,Sheikhupura Road Branch,"6,500.00",Pending,N/A,N/A,Invoice Sent - Pending
+MARCH,41,03/17/2026,N/A,SBL,Main Branch Multan,"192,260.00",Pending,N/A,N/A,Approval Waiting
+MARCH,42,03/17/2026,FES-DIB-1379,DIB,Urdu Bazar Branch,"58,750.00",Pending,27-Mar-26,"58,750.00",Payment Pending - Bank Processing
+MARCH,43,03/17/2026,N/A,BAL,Railway Road Branch,"294,960.00",Pending,N/A,N/A,Approval Received but not paid
+MARCH,44,03/18/2026,N/A,DIB,Canal Road Branch,"127,370.00",Pending,N/A,N/A,Approval Waiting
+MARCH,45,03/19/2026,N/A,BAL,Kalaskay Branch,"0.00",Cancelled,N/A,N/A,Cancelled
+MARCH,46,03/19/2026,N/A,BAL,Kamoki Branch,"162,800.00",Pending,N/A,N/A,Approval Waiting
+MARCH,47,03/19/2026,N/A,BAL,WANDALA BARNCH SHAHDARA,"10,000.00",Received,19-Mar-26,"10,000.00",Completion Pending - Received
+MARCH,48,03/24/2026,FES-BAL-1366,BAL,Race Course Branch,"488,860.00",Received,26-Mar-26,"488,860.00",Invoice Ready
+MARCH,49,03/24/2026,N/A,JS,Khuzdar Branch,"0.00",Cancelled,N/A,N/A,Cancelled
+MARCH,50,03/24/2026,FES-JS-1374,JS,Shad Bagh,"41,900.00",Received,10-Apr-26,"41,900.00",Payment Pending - Received Early April
+MARCH,51,03/24/2026,N/A,BAL,Katcheri chowk Branch,"0.00",Cancelled,N/A,N/A,Cancelled
+MARCH,52,03/25/2026,N/A,JS,Riwind Road Branch,"485,850.00",Pending,N/A,N/A,Approval Waiting
+MARCH,53,03/25/2026,FES-BAL-1366,BAL,GUJRANWALA CANTT,"488,860.00",Received,26-Mar-26,"488,860.00",Invoice Ready
+MARCH,54,03/25/2026,N/A,IBG-BAL,IBG Gulberg Road Branch,"64,750.00",Pending,N/A,N/A,Approval Waiting
+MARCH,55,03/25/2026,N/A,SBL,Liaqat Road,"0.00",Pending,N/A,N/A,Approval Waiting
+MARCH,56,03/25/2026,FES-IBG-1365,BAL-IBG,Mandi Faizabad Branch,"129,918.00",Received,01-Apr-26,"129,918.00",Invoice Ready
+MARCH,57,03/25/2026,N/A,BAL,Race Course Branch,"13,000.00",Received,25-Mar-26,"13,000.00",Invoice Pending
+MARCH,58,03/26/2026,N/A,BAL,Shahdra Branch,N/A,Pending,N/A,N/A,Invoice Pending
+MARCH,59,03/26/2026,N/A,JS,Wapda Town Phase 1 Branch,"95,550.00",Pending,N/A,N/A,Approval Waiting
+MARCH,60,03/26/2026,N/A,JS,Choburji Branch,"0.00",Cancelled,N/A,N/A,Cancelled
+MARCH,61,03/26/2026,N/A,BAL,Wapda Town Branch,"36,300.00",Received,03-Apr-26,"36,300.00",Invoice Pending
+MARCH,62,03/26/2026,N/A,BAL,Kamoki Branch,"10,600.00",Received,01-Apr-26,"10,600.00",Invoice Pending
+MARCH,63,03/26/2026,N/A,BAL,Kamoki Branch,"18,400.00",Received,22-Apr-26,"18,400.00",Invoice Pending
+MARCH,64,03/26/2026,FES-BAL-1366,BAL,GULAB PURA,  RAHWALI CANTT,"488,860.00",Received,02-Apr-26,"488,860.00",Invoice Ready
+MARCH,65,03/26/2026,N/A,BAL,Samnabad Branch,"97,150.00",Pending,N/A,N/A,Approval Waiting
+MARCH,66,03/26/2026,N/A,BAL,Pirmahal Road Branch,"47,900.00",Cancelled,N/A,N/A,Cancelled
+MARCH,67,03/27/2026,FES-BAL-1375,BAL,Kamoki Branch,"164,410.00",Received,30-Mar-26,"164,410.00",Invoice Ready
+MARCH,68,03/27/2026,FES-BAL-1366,BAL,Chuburji Lahore Branch,"488,860.00",Received,27-Mar-26,"488,860.00",Invoice Ready
+MARCH,69,03/27/2026,N/A,IBG-BAL,IBG Gujrat,"14,500.00",Pending,N/A,N/A,Approval Waiting
+MARCH,70,03/27/2026,N/A,JS,Vehari Branch,"67,750.00",Pending,N/A,N/A,Approval Waiting
+MARCH,71,03/27/2026,FES-BAL-1375,BAL,Sambrial Branch,"164,410.00",Received,10-Apr-26,"164,410.00",Invoice Ready
+MARCH,72,03/30/2026,FES-IBG-1365,BAL-IBG,Ib Main Branch Lahore,"129,918.00",Received,30-Mar-26,"129,918.00",Invoice Ready
+MARCH,73,03/30/2026,N/A,JS,Wazirabad Branch,"43,090.00",Pending,N/A,N/A,Approval Waiting
+SUMMARY,,,,,TOTAL THROUGH MARCH 2026,,,,"","",
+,,,,,Total Records with Received Payment,"12,847,889.00",Received,,"12,847,889.00","Multiple Invoices - Bank Processed"
+,,,,,Total Records with Pending Payment,"7,625,650.00",Pending,,"0.00","Awaiting Bank/PO Approval"
+,,,,,TOTAL INVOICED,"20,473,539.00",MIXED,,"12,847,889.00","67% Paid, 33% Pending"

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gmail ➔ Excel Automator Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="glow-bg"></div>
+    <div class="app-container">
+        <!-- HEADER -->
+        <header class="app-header">
+            <div class="logo-area">
+                <i class="fa-solid fa-wand-magic-sparkles logo-icon animate-pulse"></i>
+                <div class="logo-text">
+                    <h1>Gmail ➔ Excel</h1>
+                    <span>AUTOMATOR & RECONCILER</span>
+                </div>
+            </div>
+            <div class="status-badge" id="statusBadge">
+                <span class="status-dot green"></span>
+                <span class="status-text">Server Connected</span>
+            </div>
+        </header>
+
+        <!-- DASHBOARD GRID -->
+        <div class="dashboard-grid">
+            <!-- SIDEBAR: CONFIG & STATS -->
+            <aside class="sidebar">
+                <!-- STATS CARD -->
+                <div class="glass-card stats-card">
+                    <h2><i class="fa-solid fa-chart-simple icon-color"></i> Sync Summary</h2>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-label">Pending Reviews</span>
+                            <span class="stat-value text-glow-yellow" id="statPending">0</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Synced Today</span>
+                            <span class="stat-value text-glow-green" id="statSynced">0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CONFIGURATION FORM CARD -->
+                <div class="glass-card config-card">
+                    <h2><i class="fa-solid fa-sliders icon-color"></i> Configuration</h2>
+                    <form id="settingsForm">
+                        <div class="form-group">
+                            <label for="gmailAddress">Gmail Address</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-envelope input-icon"></i>
+                                <input type="email" id="gmailAddress" required placeholder="user@gmail.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="appPassword">Gmail App Password</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-key input-icon"></i>
+                                <input type="password" id="appPassword" required placeholder="16-character code">
+                            </div>
+                            <span class="help-text">Generate this in Google Account > Security > 2-Step Verification > App Passwords.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="excelPath">Excel File Path</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-file-excel input-icon"></i>
+                                <input type="text" id="excelPath" required placeholder="Customer Complaints & Payment Status 2026.xlsx">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="syncDays">Scan History (Days)</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-calendar-days input-icon"></i>
+                                <input type="number" id="syncDays" min="1" max="90" required value="30">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="searchQuery">Gmail Search Query</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-magnifying-glass input-icon"></i>
+                                <input type="text" id="searchQuery" required placeholder="subject:(PO OR payment)">
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary" id="saveSettingsBtn">
+                            <i class="fa-solid fa-floppy-disk"></i> Save Settings
+                        </button>
+                    </form>
+                </div>
+            </aside>
+
+            <!-- MAIN ACTION & LIST AREA -->
+            <main class="main-content">
+                <!-- TOP CONTROLS -->
+                <div class="action-bar">
+                    <button class="btn btn-scan" id="scanBtn">
+                        <i class="fa-solid fa-rotate animate-spin-hover"></i> Scan Gmail for PO Numbers
+                    </button>
+                    <button class="btn btn-success" id="syncAllBtn" disabled>
+                        <i class="fa-solid fa-check-double"></i> Approve & Sync Selected (<span id="selectedCount">0</span>)
+                    </button>
+                </div>
+
+                <!-- NOTIFICATIONS / STATS INFO -->
+                <div id="infoAlert" class="alert-info hidden">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <span id="infoAlertText"></span>
+                </div>
+
+                <!-- REVIEW QUEUE -->
+                <section class="queue-section">
+                    <div class="section-header">
+                        <h2><i class="fa-solid fa-list-check icon-color"></i> Match & Review Queue</h2>
+                        <div class="select-all-wrapper">
+                            <input type="checkbox" id="selectAllCheckbox" disabled>
+                            <label for="selectAllCheckbox">Select All</label>
+                        </div>
+                    </div>
+
+                    <div id="emptyQueue" class="empty-state">
+                        <i class="fa-solid fa-envelope-open-text empty-icon"></i>
+                        <h3>Queue is Empty</h3>
+                        <p>Click "Scan Gmail for PO Numbers" to fetch recent payment and approval emails matched by PO number to your Excel file rows.</p>
+                    </div>
+
+                    <div class="matches-list" id="matchesList">
+                        <!-- Matches will be dynamically populated here -->
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <!-- LOADING OVERLAY -->
+    <div id="loadingOverlay" class="overlay hidden">
+        <div class="spinner-card">
+            <div class="spinner"></div>
+            <h3 id="loadingText">Processing Gmail Sync...</h3>
+            <p>Please wait, matching PO numbers to columns...</p>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast hidden"></div>
+</body>
+</html>

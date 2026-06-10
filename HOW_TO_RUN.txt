@@ -1,0 +1,163 @@
+HOW TO RUN YOUR EMAIL TO EXCEL AUTOMATOR APP
+=============================================
+
+QUICK START:
+============
+1. Double-click: Start_Excel_Automator.bat
+2. Wait for 2-3 black windows to appear
+3. Browser opens automatically to: http://localhost:5173
+4. If you see connection error, read TROUBLESHOOTING below
+
+DETAILED STEPS:
+===============
+
+FIRST TIME SETUP:
+1. Install Python 3.8+ (https://www.python.org/downloads/)
+   - IMPORTANT: Check "Add Python to PATH" during installation
+2. Install Node.js LTS (https://nodejs.org/)
+   - IMPORTANT: Check "Add to PATH" during installation  
+3. Restart your computer to apply PATH changes
+
+RUNNING THE APP:
+1. Double-click: C:\Users\SL LAPTOP\Desktop\Ainy\Start_Excel_Automator.bat
+2. You'll see a console with installation messages (first time takes 2-3 minutes)
+3. Two more black windows will open:
+   - "Backend Server" (Python/FastAPI)
+   - "Frontend Server" (Node/Vite)
+4. DO NOT CLOSE these black windows while using the app
+5. Browser will open to http://localhost:5173
+
+IF CONNECTION ERROR APPEARS:
+=============================
+
+ERROR: "Connection error. Is backend running?"
+This means the frontend can't reach the backend. Check these:
+
+QUICK FIX (Try in order):
+1. Close the browser tab
+2. Look at the two black windows:
+   - Backend window should say "Application startup complete"
+   - Frontend window should say "Local: http://localhost:5173"
+3. If either says ERROR or FAILED:
+   - Note the error message
+   - See DETAILED TROUBLESHOOTING below
+
+4. Wait 10 seconds, then refresh browser (Ctrl+R or F5)
+5. Try clicking "Scan Gmail" button to test connection
+
+DETAILED TROUBLESHOOTING:
+========================
+
+PROBLEM 1: "Module not found: win32com"
+FIX:
+- Close all black windows
+- Open PowerShell (right-click, Run as Administrator)
+- Run: pip install pywin32
+- Run: pywin32_postinstall -install
+- Try starting app again
+
+PROBLEM 2: Port 8000 already in use
+FIX:
+- Close other applications that might use port 8000
+- Or: netstat -ano | find "8000" to see what's using it
+- Kill that process or restart computer
+
+PROBLEM 3: Port 5173 already in use  
+FIX:
+- Close other Node.js apps (other instances of this app)
+- Or kill the process using netstat command above
+
+PROBLEM 4: Backend window shows errors about imports
+FIX:
+- Run in PowerShell: pip install -r backend/requirements.txt
+- Make sure all packages are installed:
+  * fastapi
+  * uvicorn
+  * openpyxl
+  * pydantic
+  * pywin32
+  * python-multipart
+
+PROBLEM 5: Excel file "does not exist locally"
+FIX:
+- In app settings, verify Excel file path is correct
+- Should be: C:\Users\SL LAPTOP\Desktop\Ainy\Customer_Complaints___Payment_Status_2026_ainy_updated_6.xlsx
+- Or whatever your actual Excel file name is
+
+PROBLEM 6: Frontend won't load at all
+FIX:
+- Delete folder: frontend/node_modules
+- Delete file: frontend/package-lock.json
+- Run Start_Excel_Automator.bat again
+
+MANUAL START (If batch file fails):
+==================================
+If Start_Excel_Automator.bat doesn't work, try this:
+
+PowerShell Window 1:
+cd C:\Users\SL LAPTOP\Desktop\Ainy
+python -m uvicorn backend.main:app --host 0.0.0.0 --port 8000
+
+PowerShell Window 2:
+cd C:\Users\SL LAPTOP\Desktop\Ainy\frontend
+npm run dev -- --host
+
+Then open browser: http://localhost:5173
+
+WHAT THE APP DOES:
+==================
+- Scans Gmail for emails with PO numbers and payment mentions
+- Matches them to Excel entries by PO/Ticket number
+- Updates Excel with payment status automatically
+- Prevents duplicates (fixed!)
+- Uses correct month sheets (fixed!)
+- Records correct email dates (fixed!)
+
+CONFIGURATION:
+==============
+First time you run the app:
+1. Go to Settings tab
+2. Enter:
+   - Gmail address (your email)
+   - Gmail App Password (NOT your regular password)
+     * Generate here: https://myaccount.google.com/apppasswords
+   - Excel file path (should auto-detect)
+3. Click Save Settings
+4. Click "Scan Gmail" to test
+
+PORTS USED:
+===========
+- Frontend: http://localhost:5173
+- Backend:  http://localhost:8000
+- Make sure nothing else uses these ports
+
+QUICK TEST:
+===========
+To test if everything is running:
+1. Open http://localhost:5173 (should show the app)
+2. Open http://localhost:8000/api/health (should show: {"status":"ok"})
+
+If health check fails, backend is not running properly.
+
+TIPS:
+=====
+- Keep both black windows open while using the app
+- If app freezes, check the backend window for errors
+- Always close the app properly (close the windows, don't just close browser)
+- First scan takes longer because it's connecting to Gmail
+
+STILL HAVING ISSUES?
+====================
+1. Check that Python and Node.js are in your PATH:
+   - Open PowerShell and run: python --version
+   - Open PowerShell and run: node --version
+   - Both should show version numbers, not "not found"
+
+2. Check the console output in the black windows for error messages
+
+3. Run diagnostic: DIAGNOSTIC.bat (in the Ainy folder)
+
+4. Check backend\config.json - should have your Gmail settings
+
+That's it! The app is now fixed with no duplicates, correct month sheets, and correct dates!
+

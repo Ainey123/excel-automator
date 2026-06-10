@@ -1,0 +1,8 @@
+{
+  "gmail_address": "fesopreations@gmail.com",
+  "app_password": "nmdk fqkn uegz gglu",
+  "excel_file_path": "Customer_Complaints___Payment_Status_2026_ainy_updated_6.xlsx",
+  "google_sheets_url": "https://script.google.com/macros/s/AKfycbyNZmlgbU4MV0v16cJM-zdjRv_-XEV7a-8ipbmY43IXq9ZpX_1IAHm5U4i8sE7xd782BA/exec",
+  "search_query": "subject:(PO OR \"Purchase Order\" OR payment OR invoice)",
+  "last_sync_days": 30
+}

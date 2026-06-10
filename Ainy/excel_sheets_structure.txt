@@ -1,0 +1,78 @@
+Sheets in file: ['Summary Sheet', 'Jan 2026', 'Feb 2026', 'Mar 2026', 'April 2026', 'May 2026', 'Sheet5']
+
+=== Sheet: Summary Sheet (Max row: 18, Max col: 3) ===
+  Row 1: ['Sr.', 'hardform', 'softform']
+  Row 2: [1, 'ok', 'ok']
+  Row 3: [None, None, None]
+  Row 4: [None, None, None]
+  Row 5: [None, None, None]
+  Row 6: [None, None, None]
+  Row 7: [None, None, None]
+  Row 8: [None, None, None]
+  Row 9: [None, None, None]
+
+=== Sheet: Jan 2026 (Max row: 346, Max col: 47) ===
+  Row 1: ['       ', None, None, None, None, None, None, None, None, None, None, None, "QUOTATION TO CUSTOMER'S", None]
+  Row 2: [None, 'DATE', 'STATUS', 'QTY', None, None, None, None, None, None, None, None, None, None]
+  Row 3: [None, None, 'TOTAL COMPLAINS', 129, None, None, None, None, None, None, None, None, None, None]
+  Row 4: [None, None, 'INPROCESS COMPLAINS', 5, None, None, None, None, None, None, None, None, None, None]
+  Row 5: [None, None, 'QUOTATION PENDING', 2, None, None, None, None, None, None, None, None, None, None]
+  Row 6: [None, None, 'APPROVAL WAITING', 38, None, None, ' ', None, None, None, None, None, None, None]
+  Row 7: [None, None, 'CANCEL COMPLAINS', 13, None, None, None, None, None, None, None, None, None, None]
+  Row 8: [None, None, 'COMPLETIONS PENDING ', 1, None, None, None, None, None, None, None, None, None, None]
+  Row 9: [None, None, 'INVOICE READY BUT PO PENDING', 32, None, None, None, None, None, None, None, None, None, None]
+
+=== Sheet: Feb 2026 (Max row: 282, Max col: 43) ===
+  Row 1: ['CUSTOMER DETAILS & TASK ASSIGNED TO', None, None, None, None, None, None, None, None, None, None, None, "QUOTATION TO CUSTOMER'S", None]
+  Row 2: [None, 'DATE', 'STATUS', 'QTY', None, None, None, None, None, None, None, None, None, None]
+  Row 3: [None, None, 'TOTAL COMPLAINS', 69, None, None, None, None, None, None, None, None, None, None]
+  Row 4: [None, None, 'INPROCESS COMPLAINS', 0, None, None, None, None, None, None, None, None, None, None]
+  Row 5: [None, None, 'QUOTATION PENDING', 0, None, None, None, None, None, None, None, None, None, None]
+  Row 6: [None, None, 'APPROVAL WAITING', 22, None, None, None, None, None, None, None, None, None, None]
+  Row 7: [None, None, 'APPROVAL RECEIVED ', 1, None, None, None, None, None, None, None, None, None, None]
+  Row 8: [None, None, 'CANCEL COMPLAINS', 16, None, None, None, None, None, None, None, None, None, None]
+  Row 9: [None, None, 'COMPLETIONS PENDING ', 0, None, None, None, None, None, None, None, None, None, None]
+
+=== Sheet: Mar 2026 (Max row: 988, Max col: 42) ===
+  Row 1: ['SR #', 'DATE', 'TICKET # / SUBJECT', 'CITY', 'REGION', 'CLIENT NAME', 'BRANCH', 'BRANCH CODE', 'SERVICE REQUIRED', 'CLIENT POC WITH CONTACT', 'FES POC WITH CONTACT', 'COMPLAIN STATUS', 'QUOTATION REF #', 'QUOTATION DATE']
+  Row 2: ['1', datetime.datetime(2026, 3, 2, 0, 0), 152592, 'Lahore', 'Central', 'BAL-IBG', 'IB Main Branch Lahore', 5501, 'Glass Work', 'Ib Main Branch Lahore', 'Asif - 0310-4626317', 'Invoice Ready', 'FES-284', datetime.datetime(2026, 3, 2, 0, 0)]
+  Row 3: [2, datetime.datetime(2026, 3, 2, 0, 0), 152636, 'Lahore', 'Central', 'BAL-IBG', 'Kot Lakhpat Branch', 5712, 'Elecrical Work', 'Asghar- 021-111-777-786', 'Asif - 0310-4626317', 'Invoice Ready', 'FES-285', datetime.datetime(2026, 3, 2, 0, 0)]
+  Row 4: [3, datetime.datetime(2026, 3, 2, 0, 0), 152640, 'Okara', 'South', 'BAL-IBG', 'M.A linnah Road Branch', 5721, 'Glass Work', 'Asghar- 021-111-777-786', 'Usman - 0322-2229436', 'Invoice Ready', 'FES-286', datetime.datetime(2026, 3, 2, 0, 0)]
+  Row 5: [4, datetime.datetime(2026, 3, 3, 0, 0), 'RE: REQUEST FOR ARRENGEMENT OF VENDOR FOR REPLACEMENT OF LED LIGHTS', 'Shakargarh', 'Central', 'BAL', 'Shakargarh Branch', 244, 'Elecrical Work', 'Mazhar Iqbal- 03074165527', 'Ali- 0326-1774545', 'Invoice Ready', 'FES-289', datetime.datetime(2026, 3, 3, 0, 0)]
+  Row 6: [5, datetime.datetime(2026, 3, 3, 0, 0), 152719, 'Faisalabad ', 'South', 'BAL', 'Eden Garden Branch', 636, 'Glass Work', 'Allia Khan - 021-111-777-786', 'Sabir- 03088749820', 'Payment Pending', 'FES-290', datetime.datetime(2026, 3, 3, 0, 0)]
+  Row 7: [6, datetime.datetime(2026, 3, 4, 0, 0), 'FW: Ticket No :ADM-1179631', 'Depalpur', 'Central', 'SBL', 'Depalpur - 0120', 120, 'Maintinance Work', 'RANA JAMSHED- 0345 4807062', 'Zeeshan- ', 'Approval Waiting', 'FES-315', datetime.datetime(2026, 3, 11, 0, 0)]
+  Row 8: [7, datetime.datetime(2026, 3, 4, 0, 0), 'Re: [External] Re: ELECTRICITY ISSUE @ DHUDIWALA BRANCH-8308, FAISALABAD', 'FAISALABAD', 'South', 'BAL', 'DHUDIWALA BRANCH', 8308, 'Elecrical Work', 'Tariq Karim- 0321-4247000', 'Hamza- 0339-4800044', 'Payment Pending', 'FES-294', datetime.datetime(2026, 3, 6, 0, 0)]
+  Row 9: [8, datetime.datetime(2026, 3, 5, 0, 0), 'RE: Network issue - Chunian Branch Kasur - 0422', 'Kasur', 'Central', 'SBL', 'Chunian Branch', '0422', 'Elecrical Work', 'M Arslan Ismail- 0306-4384091', 'Manzoor Ahmad- 3842', 'Payment Pending', 'FES-293', datetime.datetime(2026, 3, 5, 0, 0)]
+
+=== Sheet: April 2026 (Max row: 1003, Max col: 44) ===
+  Row 1: [None, None, None, None, None, None, None, None, None, None, None, None, "QUOTATION TO CUSTOMER'S", None]
+  Row 2: [None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+  Row 3: [None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+  Row 4: [None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+  Row 5: [None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+  Row 6: [None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+  Row 7: ['SR #', 'DATE', 'TICKET # / SUBJECT', 'CITY', 'REGION', 'CLIENT NAME', 'BRANCH', 'BRANCH CODE', 'SERVICE REQUIRED', 'CLIENT POC WITH CONTACT', 'FES POC WITH CONTACT', 'COMPLAIN STATUS', 'QUOTATION REF #', 'QUOTATION DATE']
+  Row 8: [1, datetime.datetime(2026, 4, 1, 0, 0), 'Fwd: Request for Wooden Panel work at Dahranwala 9230\n', 'Dahranwala', 'Central', 'JS', 'Dahranwala Branch', 9230, 'Wood Work', 'M Umer Farooq- 0347-4994189', 'Albaik- 03046009394', 'Approval Waiting', 'QJSAPR139', datetime.datetime(2026, 4, 15, 0, 0)]
+  Row 9: [2, datetime.datetime(2026, 4, 1, 0, 0), 'Fwd: Critical files and Records may damage due to rain water leakage in office room;\n', 'Lahore', 'Central', 'JS', 'The Mall Branch', None, 'Maintance Work', 'M Umer Farooq- 0347-4994189', 'N/A', 'Cancel', 'N/A', 'N/A']
+
+=== Sheet: May 2026 (Max row: 204, Max col: 42) ===
+  Row 1: [None, 'DATE', 'STATUS', 'QTY', None, None, None, None, None, None, None, None, None, None]
+  Row 2: [None, None, 'TOTAL COMPLAINS', None, None, None, None, None, None, None, None, None, None, None]
+  Row 3: [None, None, 'INPROCESS COMPLAINS', None, None, None, None, None, None, None, None, None, None, None]
+  Row 4: [None, None, 'CANCEL COMPLAINS', None, None, None, None, None, None, None, None, None, None, None]
+  Row 5: [None, None, 'DONE COMPLAINS', None, None, None, None, None, None, None, None, None, None, None]
+  Row 6: ['SR #', 'DATE', 'TICKET # / SUBJECT', 'CITY', 'REGION', 'CLIENT NAME', 'BRANCH', 'BRANCH CODE', 'SERVICE REQUIRED', 'CLIENT POC WITH CONTACT', 'FES POC WITH CONTACT', 'COMPLAIN STATUS', 'QUOTATION REF #', 'QUOTATION DATE']
+  Row 7: [1, datetime.datetime(2026, 5, 4, 0, 0), 158660, 'Gujranwala', 'Central', 'BAL', '\tRoyal Palm City', 865, 'Electric Work', 'Shahram Ahmed- 021-111-777-786', 'N/A', 'Invoice Pendind', 'QBALMAY104', datetime.datetime(2026, 5, 6, 0, 0)]
+  Row 8: [2, datetime.datetime(2026, 5, 4, 0, 0), 158843, 'Okara', 'South', 'BAL-IBG', 'M.A Jinnah road Branch', 5721, 'Electric Work', 'Shahram Ahmed- 021-111-777-786', 'N/A', 'Approval Waiting', 'QBALMAY105', datetime.datetime(2026, 5, 6, 0, 0)]
+  Row 9: [3, datetime.datetime(2026, 5, 4, 0, 0), 158660, 'Gujranwala', 'Central', 'BAL', '\tRoyal Palm City', None, 'Electric Work', 'Mazhar Iqbal- 03074165527', 'Zahid- 03074610244', 'Quotation Pending', 'N/A', 'N/A']
+
+=== Sheet: Sheet5 (Max row: 60, Max col: 7) ===
+  Row 1: [None, 'January', None, None, None, None, None]
+  Row 2: [datetime.datetime(2026, 1, 5, 0, 0), 'Quotations for installation of PMT at 25- KVA Main boulevard DHA Phase III Lahore', 'Lahore', 'UBL ', 'DHA Phase III ', None, 'Approval Waiting']
+  Row 3: [datetime.datetime(2026, 1, 6, 0, 0), 'RE: Electricity Issue-0053', 'Gujranwala', 'BAL', 'Main Branch Gujranwla', None, 'Invoice Ready']
+  Row 4: [datetime.datetime(2026, 1, 7, 0, 0), 'RE: Engineering survey Report for Relocation of Shujabad Branch 0405', 'Shujabad', 'BAL', 'Shujabad Branch', None, 'Approval Waiting']
+  Row 5: [datetime.datetime(2026, 1, 7, 0, 0), "RE: 0064 - Peshawar City Branch - ATM Vestibule's and 8x IP Camera's not working / faulty issue", 'Peshawer', 'BAL', 'Peshawer City Branch', None, 'Payment Received']
+  Row 6: [datetime.datetime(2026, 1, 7, 0, 0), ": 0064 - Peshawar City Branch - ATM Vestibule's and 8x IP Camera's not working / faulty issue\n", 'Peshawer', 'BAL', 'Peshawer City Branch', None, 'Payment Received']
+  Row 7: [datetime.datetime(2026, 1, 7, 0, 0), 'RE: Branch is down due to wapda power failure', 'Lahore', 'BAL-IBG', 'IBG Multan Road Branch Lahore', None, 'Invoice Ready']
+  Row 8: [datetime.datetime(2026, 1, 8, 0, 0), 'RE: ELECTRICITY METER BURN AT ROHILLANWALI BRANCH 0974', 'Rohillanwali', 'BAL', 'Rohillanwali Branch', None, 'Payment pending ']
+  Row 9: [datetime.datetime(2026, 1, 9, 0, 0), 'RE: Illegal Extension Of Electricity Load IBG Peshawar Road Westridge Branch 5730', 'Peshawer', 'BAL-IBG', 'IBG Peshawar Road Westridge Branch', None, 'Inprocess']

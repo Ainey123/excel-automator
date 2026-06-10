@@ -1,0 +1,293 @@
+QUICK REFERENCE GUIDE - CELL UPDATES FOR CUSTOMER COMPLAINTS FILE
+Generated: May 21, 2026
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+COLUMN MAPPING - PAYMENT TRACKING COLUMNS
+═══════════════════════════════════════════════════════════════════════════════════
+
+Customer Complaints Excel File - Payment Update Columns:
+
+Column Position → Column Letter → Column Name → What to Enter
+─────────────────────────────────────────────────────────────────
+
+26              → Z           → INVOICE #              (Search field - DO NOT EDIT)
+27              → AA          → INVOICE DATE           (Reference - DO NOT EDIT)
+30              → AD          → INVOICE AMOUNT         (Reference - DO NOT EDIT)
+
+35              → AI          → RECEIVING DATE         → ENTER: Payment Date from BAFL Register
+36              → AJ          → PAYMENT RECEIVED      → ENTER: "FULL" or "PARTIAL"
+37              → AK          → REMAINING BALANCE     → ENTER: 0 (for full payments)
+38              → AL          → PAYMENT RECEIVED INTO → ENTER: "BAFL Alfalah Bank"
+39              → AM          → PAYMENT STATUS        → ENTER: "COMPLETED"
+40              → AN          → MODE OF PAYMENT       → ENTER: "BAFL IBFT (Alfalah to Other)"
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+STEP-BY-STEP INSTRUCTION - HOW TO UPDATE ONE ROW
+═══════════════════════════════════════════════════════════════════════════════════
+
+EXAMPLE: You found Invoice "FES-BAL-820" in Row 45 of Jan 2026 Sheet
+Payment Date from BAFL Register: 30-Jan-26
+
+STEP 1: Click on Cell AI45 (RECEIVING DATE column)
+        → Type: 30-Jan-26
+        → Press Tab to move to next cell
+
+STEP 2: Now in Cell AJ45 (PAYMENT RECEIVED PARTIAL/FULL)
+        → Type: FULL
+        → Press Tab
+
+STEP 3: Now in Cell AK45 (REMAINING BALANCE)
+        → Type: 0
+        → Press Tab
+
+STEP 4: Now in Cell AL45 (PAYMENT RECEIVED INTO)
+        → Type: BAFL Alfalah Bank
+        → Press Tab
+
+STEP 5: Now in Cell AM45 (PAYMENT STATUS)
+        → Type: COMPLETED
+        → Press Tab
+
+STEP 6: Now in Cell AN45 (MODE OF PAYMENT)
+        → Type: BAFL IBFT (Alfalah to Other)
+        → Press Enter to confirm
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+PAYMENT DATES AND CORRESPONDING INVOICES - QUICK LOOKUP
+═══════════════════════════════════════════════════════════════════════════════════
+
+WHEN YOU FIND AN INVOICE, USE THIS TABLE TO GET THE PAYMENT DATE:
+
+DATE: 01-JAN-26 → Invoices: 710 | FES-BAL-878 | FES-BAL-880 | FES-BAL-881
+      → Enter in RECEIVING DATE: 01-Jan-26
+
+DATE: 13-JAN-26 → Invoices: 710 (NOTE: 710 may appear in two dates)
+      → Enter in RECEIVING DATE: 13-Jan-26
+
+DATE: 30-JAN-26 → Invoices: FES-BAL-820 | FES-BAL-988 | FES-BAL-1200 | FES-BAL-1146
+                           → And 70+ more line items (main invoices)
+      → Enter in RECEIVING DATE: 30-Jan-26
+
+DATE: 10-FEB-26 → Invoices: FES-BAL-1004 | FES-BAL-981 | FES-BAL-982
+      → Enter in RECEIVING DATE: 10-Feb-26
+
+DATE: 13-FEB-26 → Invoices: FES-BAL-1165 | FES-BAL-1191 | FES-BAL-1192 | FES-BAL-1223
+      → Enter in RECEIVING DATE: 13-Feb-26
+
+DATE: 27-FEB-26 → Invoices: FES-BAL-1140 | FES-BAL-1148 | FES-BAL-1175 | FES-BAL-1184
+                           → FES-BAL-1185 | FES-BAL-1196
+      → Enter in RECEIVING DATE: 27-Feb-26
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+SEARCH STRATEGY - HOW TO FIND INVOICES IN CUSTOMER COMPLAINTS FILE
+═══════════════════════════════════════════════════════════════════════════════════
+
+Method 1: Using Find Function (FASTEST)
+─────────────────────────────────────────
+1. Open Customer Complaints Excel file
+2. Click on "Jan 2026" sheet tab at bottom
+3. Press CTRL + F (opens Find dialog)
+4. Type: FES-BAL-820 (or any invoice number)
+5. Click "Find All" to see all instances
+6. Click on result → Excel jumps to that row
+7. Look at Column Z (INVOICE #) to confirm
+8. Update cells in that row as instructed above
+9. Press CTRL + F again and repeat for next invoice
+
+Method 2: Manual Search (if Find not working)
+──────────────────────────────────────────────
+1. Go to top of sheet (CTRL + Home)
+2. Look at Column Z (INVOICE # column)
+3. Scroll down and scan for invoice numbers
+4. When found, check Column AD (INVOICE AMOUNT) to confirm
+5. Update that row
+
+Method 3: Filter Function (for batch operations)
+─────────────────────────────────────────────────
+1. Click on column Z header (INVOICE #)
+2. Click Data menu → AutoFilter
+3. Click dropdown arrow in INVOICE # column
+4. Search/select specific invoice
+5. Only that invoice's rows display
+6. Update all displayed rows
+7. Remove filter to see all rows again
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+COMMON ENTRY TEMPLATES - COPY AND PASTE
+═══════════════════════════════════════════════════════════════════════════════════
+
+For FULL PAYMENT Received (Most Common):
+─────────────────────────────────────────
+
+RECEIVING DATE (Col 35):        01-Jan-26    [or appropriate date]
+PAYMENT PARTIAL/FULL (Col 36):  FULL
+REMAINING BALANCE (Col 37):     0
+PAYMENT INTO (Col 38):          BAFL Alfalah Bank
+PAYMENT STATUS (Col 39):        COMPLETED
+MODE OF PAYMENT (Col 40):       BAFL IBFT (Alfalah to Other)
+
+For PARTIAL PAYMENT (If Applicable):
+────────────────────────────────────
+
+RECEIVING DATE (Col 35):        [Payment date]
+PAYMENT PARTIAL/FULL (Col 36):  PARTIAL
+REMAINING BALANCE (Col 37):     [Amount not yet paid]
+PAYMENT INTO (Col 38):          BAFL Alfalah Bank
+PAYMENT STATUS (Col 39):        PARTIALLY COMPLETED
+MODE OF PAYMENT (Col 40):       BAFL IBFT (Alfalah to Other)
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+VERIFICATION - HOW TO VERIFY YOUR UPDATES ARE CORRECT
+═══════════════════════════════════════════════════════════════════════════════════
+
+After updating a row, verify:
+
+1. ☐ Column Z (INVOICE #): Shows the invoice number you were looking for
+   
+2. ☐ Column AD (INVOICE AMOUNT): Amount makes sense (in thousands or tens of thousands)
+   
+3. ☐ Column AI (RECEIVING DATE): Shows date in format DD-Mon-YY
+   
+4. ☐ Column AJ (PAYMENT PARTIAL/FULL): Shows either "FULL" or "PARTIAL"
+   
+5. ☐ Column AK (REMAINING BALANCE): Shows "0" for full payments
+   
+6. ☐ Column AL (PAYMENT INTO): Shows "BAFL Alfalah Bank" or similar
+   
+7. ☐ Column AM (PAYMENT STATUS): Shows "COMPLETED"
+   
+8. ☐ Column AN (MODE OF PAYMENT): Shows "BAFL IBFT" or full payment method name
+
+If all checks pass: ✓ ROW IS CORRECTLY UPDATED
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+TROUBLESHOOTING - IF YOU CAN'T FIND AN INVOICE
+═══════════════════════════════════════════════════════════════════════════════════
+
+Issue: "I searched for FES-BAL-820 but found nothing"
+───────────────────────────────────────────────────
+Possible Causes:
+→ Invoice may be in a different sheet (check Feb 2026, Mar 2026 sheets)
+→ Invoice number might be formatted differently (check for spaces)
+→ Invoice might not be in Customer Complaints yet (needs to be added)
+→ Searching in wrong column (make sure searching in whole sheet, not just one column)
+
+Solution Steps:
+1. Try searching without "FES-BAL-" - just search "820"
+2. Try each sheet (Jan, Feb, Mar, April, May)
+3. Check if invoice appears in BAFL Register but not in Complaints
+4. Note down invoices NOT found - these need investigation
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+BATCH PROCESSING - UPDATING MULTIPLE ROWS AT ONCE
+═══════════════════════════════════════════════════════════════════════════════════
+
+If you want to update multiple rows with the same payment date:
+
+Method 1: Copy-Paste Formula Approach
+──────────────────────────────────────
+1. Update the first row manually (as instructed)
+2. Click on cell in RECEIVING DATE of that row
+3. Copy the cell (CTRL + C)
+4. Select all other rows with same payment date
+5. Paste (CTRL + V) - they all get same date
+
+Method 2: Repetitive Entry Approach
+────────────────────────────────────
+1. For each new row, use keyboard navigation:
+   - Type first cell value
+   - Press Tab to move to next column
+   - Type next value
+   - Continue until all 6 cells filled
+   - Press Enter to move to next row
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+EXPECTED RESULTS AFTER ALL UPDATES
+═══════════════════════════════════════════════════════════════════════════════════
+
+After completing all invoice matches:
+
+- Total invoices found and updated: 16+ major invoice numbers
+- Total line items matched: 179
+- All matching rows should have:
+  * Payment Status = "COMPLETED"
+  * Mode of Payment = "BAFL IBFT (Alfalah to Other)"
+  * Remaining Balance = 0
+  
+Outstanding items to identify:
+- Any invoice in Customer Complaints NOT found in BAFL Register → OUTSTANDING PAYMENT
+- Any invoice in BAFL Register NOT found in Customer Complaints → NEEDS TO BE ADDED
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+QUICK REFERENCE - INVOICE NUMBER SEARCH ORDER
+═══════════════════════════════════════════════════════════════════════════════════
+
+Priority order to search (by payment amount - largest first):
+
+1. FES-BAL-1192 (716,200) - 13-Feb-26
+2. FES-BAL-820  (685,377) - 30-Jan-26
+3. 710          (1,480,490) - 13-Jan-26
+4. FES-BAL-981  (463,280) - 10-Feb-26
+5. FES-BAL-1175 (213,900) - 27-Feb-26
+6. FES-BAL-1184 (265,000) - 27-Feb-26
+7. FES-BAL-988  (235,300) - 30-Jan-26
+8. FES-BAL-1200 (195,885) - 30-Jan-26
+9. FES-BAL-1165 (153,825) - 13-Feb-26
+10. FES-BAL-880 (169,685) - 01-Jan-26
+
+This order helps because larger invoices are easier to spot if they're in wrong place.
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+IMPORTANT NOTES
+═══════════════════════════════════════════════════════════════════════════════════
+
+⚠ DO NOT MODIFY:
+  - Column A-Y (except where instructed)
+  - Column Z (INVOICE #) - this is search field only
+  - Column AA (INVOICE DATE)
+  - Column AD (INVOICE AMOUNT)
+
+⚠ Date Format Must Be: DD-Mon-YY
+  ✓ CORRECT: 30-Jan-26, 13-Feb-26, 10-Feb-26
+  ✗ WRONG: 30-1-26, 1/30/2026, 30/01/2026
+
+⚠ Status Must Be Consistent:
+  If payment received: Status = "COMPLETED" + Remaining Balance = "0"
+  If no payment yet: Status = "PENDING" + Remaining Balance = Invoice Amount
+
+⚠ All invoices in BAFL Register should have:
+  - Receiving Date populated
+  - Payment Status = COMPLETED
+  - Mode of Payment = BAFL IBFT (Alfalah to Other)
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+SUPPORT - ADDITIONAL HELP
+═══════════════════════════════════════════════════════════════════════════════════
+
+Reference Files:
+- BAFL Payment Register: fast enigneering - pament register_files.csv
+- Customer Complaints: Customer_Complaints___Payment_Status_2026_ainy_updated_6.xlsx
+- Analysis Report: ANALYSIS_BANK_PAYMENTS.md (detailed documentation)
+- This Document: QUICK_REFERENCE_GUIDE.txt
+
+For Questions About:
+- Invoice-to-payment matching → See: INVOICE_MATCHING_DETAILED_LIST.txt
+- File structures → See: ANALYSIS_BANK_PAYMENTS.md
+- Specific columns → See: Section 11 in ANALYSIS_BANK_PAYMENTS.md
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+END OF QUICK REFERENCE GUIDE
+═══════════════════════════════════════════════════════════════════════════════════

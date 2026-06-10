@@ -1,0 +1,7 @@
+{
+  "gmail_address": "",
+  "app_password": "",
+  "excel_file_path": "Customer Complaints & Payment Status 2026 ainy14.xlsx",
+  "search_query": "subject:(PO OR \"Purchase Order\" OR payment OR invoice)",
+  "last_sync_days": 30
+}

@@ -1,0 +1,274 @@
+DETAILED INVOICE MATCHING LIST - BAFL PAYMENT REGISTER TO CUSTOMER COMPLAINTS
+Generated: May 21, 2026
+
+===================================================================================
+FORMAT: Invoice # | PO # | Payment Date | Invoice Amount | Net Payment | Status
+===================================================================================
+
+JANUARY 2026 PAYMENTS
+=====================
+
+01-JAN-26 PAYMENTS (4 Records - 3 Invoices):
+-------------------------------------------
+Inv: 710                | PO: 306955      | Date: 13-Jan-26 | Invoice Amt: 1,480,490   | Net Payment: 1,294,013.52
+  - Status: PAID via BAFL IBFT (Alfalah)
+  - Description: (blank)
+  - Line Items: 2 (Supplies: 1,258,416 + Services: 222,074)
+  ACTION: Search Jan 2026 sheet for Invoice "710" → Update Row with:
+          - Col 35 (RECEIVING DATE): 13-Jan-26
+          - Col 36 (PAYMENT PARTIAL/FULL): FULL
+          - Col 37 (REMAINING BALANCE): 0
+          - Col 38 (PAYMENT INTO): BAFL Alfalah Bank
+          - Col 39 (PAYMENT STATUS): COMPLETED
+          - Col 40 (MODE OF PAYMENT): BAFL IBFT (Alfalah to Other)
+
+Inv: FES-BAL-878       | PO: 250063471   | Date: 01-Jan-26 | Invoice Amt: 288,950     | Net Payment: 252,554.96
+  - Status: PAID via BAFL IBFT (Alfalah)
+  - Description: Final Bill
+  - Line Items: 20 (Multiple Repair/AC line items)
+  ACTION: Search Jan 2026 sheet for "FES-BAL-878" → Update Row
+
+Inv: FES-BAL-880       | PO: 250063465   | Date: 01-Jan-26 | Invoice Amt: 169,685     | Net Payment: 148,312.13
+  - Status: PAID via BAFL IBFT (Alfalah)
+  - Description: Final Bill
+  - Line Items: 12
+  ACTION: Search Jan 2026 sheet for "FES-BAL-880" → Update Row
+
+Inv: FES-BAL-881       | PO: 250063468   | Date: 01-Jan-26 | Invoice Amt: 390,415     | Net Payment: 341,240.00
+  - Status: PAID via BAFL IBFT (Alfalah)
+  - Description: Final Bill
+  - Line Items: 12
+  ACTION: Search Jan 2026 sheet for "FES-BAL-881" → Update Row
+
+---
+
+30-JAN-26 PAYMENTS (137 Line Items - Multiple Invoices):
+---------------------------------------------------------
+
+Inv: FES-BAL-820       | PO: 260004226   | Date: 30-Jan-26 | Invoice Amt: 685,377     | Net Payment: 599,049.65
+  - Line Items: 22
+  ACTION: Search Jan 2026 sheet for "FES-BAL-820"
+
+Inv: FES-BAL-988       | PO: 260004240   | Date: 30-Jan-26 | Invoice Amt: 235,300     | Net Payment: 205,662.58
+  - Line Items: 24
+  ACTION: Search Jan 2026 sheet for "FES-BAL-988"
+
+Inv: FES-BAL-1200      | PO: 260004230   | Date: 30-Jan-26 | Invoice Amt: 195,885     | Net Payment: 171,212.09
+  - Line Items: 26
+  ACTION: Search Jan 2026 sheet for "FES-BAL-1200"
+
+Inv: FES-BAL-1146      | PO: 260004245   | Date: 30-Jan-26 | Invoice Amt: 50,590      | Net Payment: 44,217.79
+  - Line Items: 7
+  ACTION: Search Jan 2026 sheet for "FES-BAL-1146"
+
+[Plus 70+ more line items for invoices paid on 30-Jan-26]
+
+---
+
+FEBRUARY 2026 PAYMENTS
+======================
+
+10-FEB-26 PAYMENTS (3 Invoices):
+---------------------------------
+
+Inv: FES-BAL-1004      | PO: 364276      | Date: 10-Feb-26 | Invoice Amt: 48,500      | Net Payment: 42,391.13
+  - Status: PAID via BAFL IBFT (Alfalah)
+  - Description: Final Bill
+  - Line Items: 2
+  ACTION: Search Feb 2026 sheet for "FES-BAL-1004" → Update Row
+
+Inv: FES-BAL-981       | PO: 260004582   | Date: 10-Feb-26 | Invoice Amt: 463,280     | Net Payment: 329,887.31
+  - Status: PAID via BAFL IBFT (Alfalah)
+  - Description: Final Bill
+  - Line Items: 1
+  ACTION: Search Feb 2026 sheet for "FES-BAL-981" → Update Row
+
+Inv: FES-BAL-982       | PO: 260004583   | Date: 10-Feb-26 | Invoice Amt: 99,500      | Net Payment: 70,850.86
+  - Status: PAID via BAFL IBFT (Alfalah)
+  - Description: Final Bill
+  - Line Items: 1
+  ACTION: Search Feb 2026 sheet for "FES-BAL-982" → Update Row
+
+---
+
+13-FEB-26 PAYMENTS (20 Line Items - Multiple Invoices):
+-------------------------------------------------------
+
+Inv: FES-BAL-1165      | PO: 260006472   | Date: 13-Feb-26 | Invoice Amt: 153,825     | Net Payment: 134,449.79
+  - Line Items: 12
+  ACTION: Search Feb 2026 sheet for "FES-BAL-1165"
+
+Inv: FES-BAL-1191      | PO: 260006469   | Date: 13-Feb-26 | Invoice Amt: 117,530     | Net Payment: 102,726.40
+  - Line Items: 10
+  ACTION: Search Feb 2026 sheet for "FES-BAL-1191"
+
+Inv: FES-BAL-1192      | PO: 260006471   | Date: 13-Feb-26 | Invoice Amt: 716,200     | Net Payment: 625,990.42
+  - Line Items: 2
+  ACTION: Search Feb 2026 sheet for "FES-BAL-1192"
+
+Inv: FES-BAL-1223      | PO: 260006470   | Date: 13-Feb-26 | Invoice Amt: 40,800      | Net Payment: 35,661.00
+  - Line Items: 2
+  ACTION: Search Feb 2026 sheet for "FES-BAL-1223"
+
+---
+
+27-FEB-26 PAYMENTS (69 Line Items - Multiple Invoices):
+-------------------------------------------------------
+
+Inv: FES-BAL-1140      | PO: 365651      | Date: 27-Feb-26 | Invoice Amt: 6,000       | Net Payment: 5,244.26
+  - Line Items: 2
+  ACTION: Search Feb 2026 sheet for "FES-BAL-1140"
+
+Inv: FES-BAL-1148      | PO: 260008210   | Date: 27-Feb-26 | Invoice Amt: 86,580      | Net Payment: 75,674.74
+  - Line Items: 8
+  ACTION: Search Feb 2026 sheet for "FES-BAL-1148"
+
+Inv: FES-BAL-1175      | PO: 260008205   | Date: 27-Feb-26 | Invoice Amt: 213,900     | Net Payment: 186,958.03
+  - Line Items: 6
+  ACTION: Search Feb 2026 sheet for "FES-BAL-1175"
+
+Inv: FES-BAL-1184      | PO: 260008211   | Date: 27-Feb-26 | Invoice Amt: 265,000     | Net Payment: 231,621.70
+  - Line Items: 2
+  ACTION: Search Feb 2026 sheet for "FES-BAL-1184"
+
+Inv: FES-BAL-1185      | PO: 260008208   | Date: 27-Feb-26 | Invoice Amt: 98,000      | Net Payment: 85,656.32
+  - Line Items: 2
+  ACTION: Search Feb 2026 sheet for "FES-BAL-1185"
+
+Inv: FES-BAL-1196      | PO: 260008207   | Date: 27-Feb-26 | Invoice Amt: 9,200       | Net Payment: 8,041.21
+  - Line Items: 2
+  ACTION: Search Feb 2026 sheet for "FES-BAL-1196"
+
+[Plus 45+ more line items for other invoices paid on 27-Feb-26]
+
+===================================================================================
+PAYMENT SUMMARY BY DATES
+===================================================================================
+
+DATE          | # OF INVOICES | # OF LINES | TOTAL INVOICE AMOUNT | TOTAL NET PAYMENT
+01-Jan-26     | 3             | 4          | 847,635              | 737,071.61
+13-Jan-26     | 1             | 2          | 1,480,490            | 1,294,013.52
+30-Jan-26     | 4 major +     | 137        | ~2,394,307           | ~2,090,000+
+10-Feb-26     | 3             | 3          | 611,280              | 533,387.31
+13-Feb-26     | 4             | 8          | 1,227,355            | 1,070,227.19
+27-Feb-26     | 6+ major      | 69         | ~1,156,480           | ~1,010,000+
+
+TOTAL PAYMENTS: 179 LINE ITEMS ACROSS 16+ MAJOR INVOICES
+
+===================================================================================
+MATCHING INSTRUCTIONS FOR EACH PAYMENT DATE
+===================================================================================
+
+FOR 01-JAN-26 PAYMENTS:
+→ Open Customer Complaints - Jan 2026 sheet
+→ Find each invoice: 710, FES-BAL-878, FES-BAL-880, FES-BAL-881
+→ For EACH row found with these invoice numbers:
+   • Click on cell in Column 35 (RECEIVING DATE) → Enter: 01-Jan-26
+   • Click on cell in Column 36 (PAYMENT PARTIAL/FULL) → Enter: FULL
+   • Click on cell in Column 37 (REMAINING BALANCE) → Enter: 0
+   • Click on cell in Column 38 (PAYMENT INTO) → Enter: BAFL Alfalah Bank
+   • Click on cell in Column 39 (PAYMENT STATUS) → Enter: COMPLETED
+   • Click on cell in Column 40 (MODE OF PAYMENT) → Enter: BAFL IBFT (Alfalah to Other)
+
+FOR 13-JAN-26 PAYMENTS:
+→ Search Invoice: 710
+→ Receiving Date: 13-Jan-26 (Note: May have been split between 01-Jan and 13-Jan records)
+
+FOR 30-JAN-26 PAYMENTS:
+→ Search Invoices: FES-BAL-820, FES-BAL-988, FES-BAL-1200, FES-BAL-1146, and others
+→ Receiving Date: 30-Jan-26
+→ [Most records fall in this category]
+
+FOR 10-FEB-26 PAYMENTS:
+→ Open Customer Complaints - Feb 2026 sheet
+→ Search Invoices: FES-BAL-1004, FES-BAL-981, FES-BAL-982
+→ Receiving Date: 10-Feb-26
+
+FOR 13-FEB-26 PAYMENTS:
+→ Search Invoices: FES-BAL-1165, FES-BAL-1191, FES-BAL-1192, FES-BAL-1223
+→ Receiving Date: 13-Feb-26
+
+FOR 27-FEB-26 PAYMENTS:
+→ Search Invoices: FES-BAL-1140, FES-BAL-1148, FES-BAL-1175, FES-BAL-1184, FES-BAL-1185, FES-BAL-1196
+→ Receiving Date: 27-Feb-26
+
+===================================================================================
+KEY COLUMNS IN CUSTOMER COMPLAINTS FILE (FOR REFERENCE)
+===================================================================================
+
+COLUMN 26 (Z): INVOICE #
+  - Contains invoice numbers that should match BAFL Register Column 3
+  - Use this to find rows to update
+  - CTRL+F to search
+
+COLUMN 27 (AA): INVOICE DATE
+  - When the invoice was issued
+  - Should be BEFORE the payment date
+
+COLUMN 30 (AD): INVOICE AMOUNT
+  - Original invoice amount
+  - Should match or be close to amounts in BAFL Register Column 11
+
+COLUMN 35 (AI): RECEIVING DATE
+  - UPDATE THIS with Payment Date from BAFL Register Column 17
+  - Format: DD-Mon-YY (e.g., 30-Jan-26)
+
+COLUMN 36 (AJ): PAYMENT RECEIVED PARTIAL / FULL
+  - UPDATE THIS with "FULL" (since these are all complete payments from register)
+  - Enter "PARTIAL" only if there's a remaining balance
+
+COLUMN 37 (AK): REMAINING BALANCE
+  - UPDATE THIS with "0" for fully paid invoices
+  - Calculate: Invoice Amount (Col 30) - Amount Paid
+
+COLUMN 38 (AL): PAYMENT RECEIVED INTO
+  - UPDATE THIS with: "BAFL Alfalah Bank" or "BAFL - Alfalah Bank Transfer"
+  - Source: "BAFL IBFT (Alfalah to Other)" from Register
+
+COLUMN 39 (AM): PAYMENT STATUS
+  - UPDATE THIS with: "COMPLETED" or "RECEIVED"
+  - For matched payments from BAFL Register
+
+COLUMN 40 (AN): MODE OF PAYMENT
+  - UPDATE THIS with: "BAFL IBFT" or "Bank Transfer"
+  - Exact: "BAFL IBFT (Alfalah to Other)"
+
+===================================================================================
+VERIFICATION CHECKLIST
+===================================================================================
+
+Before finalizing entries:
+
+☐ Invoice number matches exactly between Register and Complaints file
+☐ Payment date is AFTER or equal to invoice date
+☐ Amount matches or is close (may differ due to tax adjustments)
+☐ No duplicate entries (invoice not recorded twice)
+☐ Payment method consistently entered as BAFL IBFT
+☐ All 179 line items accounted for or consolidated into main invoices
+☐ Date format is consistent (DD-Mon-YY)
+☐ Status is marked COMPLETED for all paid invoices
+
+Outstanding Items to Investigate:
+☐ Any invoices in Customer Complaints with NO matching payment in BAFL Register
+☐ Any invoices in BAFL Register NOT found in Customer Complaints
+☐ Amount discrepancies (if invoice amount ≠ net payment)
+☐ Missing vendor confirmations
+
+===================================================================================
+NOTES ON XLSB FILE (FAST ENGINEERING MAR - 26.xlsb)
+===================================================================================
+
+This file was not analyzed as it requires special tools to open.
+
+To access this file:
+1. Open in Microsoft Excel directly (may convert format)
+2. Extract sheet names and structures
+3. Look for similar column layouts as Customer Complaints file
+4. Cross-reference invoices from Mar 2026 against BAFL Register (if data extends there)
+
+File location: c:\Users\SL LAPTOP\Desktop\Ainy\FAST ENGINEERING MAR - 26 (3).xlsb
+
+===================================================================================
+END OF DETAILED MATCHING LIST
+Generated: 21 May 2026 | Analysis Tool: Manual + CSV Extraction
+===================================================================================
